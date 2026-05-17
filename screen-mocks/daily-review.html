@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Trackr — Daily Review</title>
+  <link rel="stylesheet" href="app-screen.css" />
+</head>
+<body>
+  <div class="screen screen--review" id="capture">
+    <div class="status-bar">9:41</div>
+    <header class="header">
+      <h1 style="font-size:22px">Daily Review</h1>
+      <div class="review-nav">
+        <button class="icon-btn" type="button" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="today-pill" type="button">Today</button>
+        <button class="icon-btn" type="button" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </header>
+    <p class="date-line">Thursday, May 16, 2026</p>
+    <div class="scroll-area scroll-area--tight">
+      <section class="card">
+        <div class="score-row">
+          <div>
+            <span class="label">CONSISTENCY SCORE</span>
+            <p class="score-big">7.2</p>
+          </div>
+          <div class="day-badge day-badge--gold" aria-hidden="true"></div>
+        </div>
+        <div class="chart">
+          <div class="avg-line"></div>
+          <div class="bars">
+          <div class="bar-col">
+            <div class="bar-track"><div class="bar-fill" style="height:55%"></div></div>
+            <span class="bar-day">S</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-track"><div class="bar-fill" style="height:72%"></div></div>
+            <span class="bar-day">M</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-track"><div class="bar-fill" style="height:68%"></div></div>
+            <span class="bar-day">T</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-track"><div class="bar-fill" style="height:80%"></div></div>
+            <span class="bar-day">W</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-track"><div class="bar-fill bar-fill--selected" style="height:91%"></div></div>
+            <span class="bar-day bar-day--selected">T</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-track"><span class="r-label">R</span></div>
+            <span class="bar-day">F</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-track"><div class="bar-fill" style="height:64%"></div></div>
+            <span class="bar-day">S</span>
+          </div>
+          </div>
+        </div>
+        <div class="stats-row">
+          <div><span class="stat-label">Yesterday</span><span class="stat-val">6.8</span></div>
+          <div><span class="stat-label">Week Avg</span><span class="stat-val">7.1</span></div>
+        </div>
+      </section>
+      <section class="card card--compact">
+        <span class="section-title" style="margin-bottom:10px;display:block">Review</span>
+        <div class="review-field">How was your day? What went well? What could be improved?</div>
+      </section>
+      <button class="primary-btn" type="button">Save</button>
+    </div>
+  </div>
+</body>
+</html>

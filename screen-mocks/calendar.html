@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Trackr — Calendar</title>
+  <link rel="stylesheet" href="app-screen.css" />
+</head>
+<body>
+  <div class="screen screen--calendar" id="capture">
+    <div class="status-bar">9:41</div>
+    <header class="header">
+      <h1>May 2026</h1>
+      <div style="display:flex;gap:4px;">
+        <button class="icon-btn" type="button" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="icon-btn" type="button" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </header>
+    <div class="scroll-area scroll-area--tight">
+      <section class="card cal-card">
+        <div class="week-row">
+          <span class="week-head">Sun</span><span class="week-head">Mon</span><span class="week-head">Tue</span>
+          <span class="week-head">Wed</span><span class="week-head">Thu</span><span class="week-head">Fri</span><span class="week-head">Sat</span>
+        </div>
+        <div class="cal-grid">
+        <div class="cal-cell" style="visibility:hidden"></div>
+        <div class="cal-cell" style="visibility:hidden"></div>
+        <div class="cal-cell" style="visibility:hidden"></div>
+        <div class="cal-cell" style="visibility:hidden"></div>
+        <div class="cal-cell" style="visibility:hidden"></div>
+        <div class="cal-cell"><span class="cal-day">1</span><span class="cal-sub">72%</span></div>
+        <div class="cal-cell"><span class="cal-day">2</span><span class="cal-sub">81%</span></div>
+        <div class="cal-cell cal-cell--rest"><span class="cal-day">3</span><span class="cal-sub">Rest</span></div>
+        <div class="cal-cell"><span class="cal-day">4</span><span class="cal-sub">68%</span></div>
+        <div class="cal-cell"><span class="cal-day">5</span><span class="cal-sub">55%</span></div>
+        <div class="cal-cell"><span class="cal-day">6</span><span class="cal-sub">90%</span></div>
+        <div class="cal-cell"><span class="cal-day">7</span><span class="cal-sub">77%</span></div>
+        <div class="cal-cell"><span class="cal-day">8</span><span class="cal-sub">64%</span></div>
+        <div class="cal-cell"><span class="cal-day">9</span><span class="cal-sub">88%</span></div>
+        <div class="cal-cell"><span class="cal-day">10</span><span class="cal-sub">70%</span></div>
+        <div class="cal-cell cal-cell--rest"><span class="cal-day">11</span><span class="cal-sub">Rest</span></div>
+        <div class="cal-cell"><span class="cal-day">12</span><span class="cal-sub">92%</span></div>
+        <div class="cal-cell"><span class="cal-day">13</span><span class="cal-sub">85%</span></div>
+        <div class="cal-cell"><span class="cal-day">14</span><span class="cal-sub">60%</span></div>
+        <div class="cal-cell"><span class="cal-day">15</span><span class="cal-sub">78%</span></div>
+        <div class="cal-cell cal-cell--today"><span class="cal-day">16</span><span class="cal-sub">58%</span></div>
+        <div class="cal-cell"><span class="cal-day">17</span><span class="cal-sub">—</span></div>
+        <div class="cal-cell"><span class="cal-day">18</span><span class="cal-sub">74%</span></div>
+        <div class="cal-cell"><span class="cal-day">19</span><span class="cal-sub">80%</span></div>
+        <div class="cal-cell"><span class="cal-day">20</span><span class="cal-sub">66%</span></div>
+        <div class="cal-cell"><span class="cal-day">21</span><span class="cal-sub">91%</span></div>
+        <div class="cal-cell cal-cell--rest"><span class="cal-day">22</span><span class="cal-sub">Rest</span></div>
+        <div class="cal-cell"><span class="cal-day">23</span><span class="cal-sub">87%</span></div>
+        <div class="cal-cell"><span class="cal-day">24</span><span class="cal-sub">76%</span></div>
+        <div class="cal-cell"><span class="cal-day">25</span><span class="cal-sub">69%</span></div>
+        <div class="cal-cell"><span class="cal-day">26</span><span class="cal-sub">83%</span></div>
+        <div class="cal-cell"><span class="cal-day">27</span><span class="cal-sub">71%</span></div>
+        <div class="cal-cell"><span class="cal-day">28</span><span class="cal-sub">79%</span></div>
+        <div class="cal-cell"><span class="cal-day">29</span><span class="cal-sub">65%</span></div>
+        <div class="cal-cell"><span class="cal-day">30</span><span class="cal-sub">94%</span></div>
+        <div class="cal-cell"><span class="cal-day">31</span><span class="cal-sub">58%</span></div>
+        </div>
+      </section>
+      <section class="card card--compact">
+        <span class="label">MONTHLY AVERAGE SCORE</span>
+        <p class="big-score">7.4<span class="score-out">/10</span></p>
+        <div class="progress-track" style="margin-top:10px"><div class="progress-fill" style="width:74%"></div></div>
+      </section>
+      <section class="card card--compact">
+        <span class="label" style="margin-bottom:10px;display:block">MONTH STATISTICS</span>
+        <div class="stats-grid">
+          <div class="stat-cell">
+            <div class="stat-icon"><span class="rest-letter">R</span></div>
+            <div class="stat-text">
+              <span class="stat-title">Rest Days</span>
+              <span class="stat-count">3</span>
+            </div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-icon"><span class="minus-icon">−</span></div>
+            <div class="stat-text">
+              <span class="stat-title">No Badge</span>
+              <span class="stat-count">4</span>
+            </div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-icon"><span class="medal medal--bronze">●</span></div>
+            <div class="stat-text">
+              <span class="stat-title">Bronze</span>
+              <span class="stat-count">6</span>
+            </div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-icon"><span class="medal medal--silver">●</span></div>
+            <div class="stat-text">
+              <span class="stat-title">Silver</span>
+              <span class="stat-count">5</span>
+            </div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-icon"><span class="medal medal--gold">●</span></div>
+            <div class="stat-text">
+              <span class="stat-title">Gold</span>
+              <span class="stat-count">8</span>
+            </div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-icon"><span class="trophy">🏆</span></div>
+            <div class="stat-text">
+              <span class="stat-title">Perfect</span>
+              <span class="stat-count">2</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
